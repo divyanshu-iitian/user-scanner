@@ -7,6 +7,7 @@ from colorama import Fore, Style
 
 from user_scanner.core.helpers import find_category, load_categories, load_modules
 from user_scanner.core.result import Result
+from user_scanner.email_scan.social.tiktok import validate_tiktok
 
 # Concurrency control
 MAX_CONCURRENT_REQUESTS = 15
